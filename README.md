@@ -8,7 +8,7 @@
 
 DMSK Systems es un proyecto personal orientado a presentar mi perfil académico, formación técnica, competencias y experiencia profesional.
 
-También constituye un espacio de aprendizaje, experimentación y desarrollo de proyectos relacionados con mis intereses tecnológicos, con especial atención a la arquitectura de redes, la administración de sistemas y la ciberseguridad.
+También constituye un espacio de aprendizaje, experimentación y desarrollo de proyectos relacionados con mis intereses tecnológicos, con especial atención a la **administración de sistemas, la arquitectura de redes y la ciberseguridad**.
 
 ## Estructura del proyecto
 
@@ -27,5 +27,3 @@ El sitio se publica mediante GitHub Pages desde la rama `main` del repositorio.
 ## Estado
 
 Proyecto en desarrollo continuo, con mejoras progresivas en su presentación, documentación y funcionalidades, además de la incorporación de nuevos proyectos técnicos.
-
-
