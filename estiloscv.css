@@ -294,7 +294,7 @@ li {
 /* ---------- Formación ---------- */
 
 .formacion {
-    grid-column: 2;
+    grid-column: 1;
 }
 
 .formacion-contenido {
@@ -355,7 +355,7 @@ li {
 /* ---------- Competencias ---------- */
 
 .competencias {
-    grid-column: 1;
+    grid-column: 2;
 }
 
 .competencias-contenido {
@@ -443,7 +443,7 @@ li {
 /* ---------- Idiomas ---------- */
 
 .idiomas {
-    grid-column: 2;
+    grid-column: 1 / -1;
 }
 
 .idiomas ul {
