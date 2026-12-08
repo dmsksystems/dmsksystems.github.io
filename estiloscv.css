@@ -235,7 +235,7 @@ li {
 /* ---------- Sobre mí ---------- */
 
 .sobre-mi {
-    grid-column: 1;
+    grid-column: 0;
     display: grid;
     grid-template-columns: minmax(0, 1fr);
     align-items: center;
