@@ -1027,3 +1027,150 @@ a:focus {
     }
 
 }
+
+/* ---------- Mejora de legibilidad ---------- */
+
+body {
+    font-size: 16px;
+    line-height: 1.7;
+    gap: 28px;
+}
+
+/* Texto general */
+
+.texto-sobre-mi p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #34312f;
+}
+
+/* Formación: evitar columnas demasiado estrechas */
+
+.formacion-contenido {
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+.estudio {
+    padding: 22px;
+}
+
+.estudio h3 {
+    font-size: 20px;
+}
+
+.estudio h4 {
+    font-size: 16px;
+}
+
+.estudio p,
+.estudio li {
+    font-size: 15px;
+    color: #514b47;
+    line-height: 1.7;
+}
+
+.estudio li {
+    margin-bottom: 10px;
+}
+
+.relacion-formativa p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* Competencias: una columna de lectura */
+
+.competencias-contenido {
+    grid-template-columns: 1fr;
+    gap: 22px;
+}
+
+.competencia {
+    padding: 19px 18px;
+}
+
+.competencia h3 {
+    font-size: 18px;
+}
+
+.competencia li {
+    font-size: 15px;
+    color: #514b47;
+    line-height: 1.7;
+    margin-bottom: 9px;
+}
+
+/* Experiencia */
+
+.puesto {
+    padding: 19px;
+}
+
+.puesto h3 {
+    font-size: 18px;
+}
+
+.puesto p,
+.puesto li {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.puesto li {
+    color: #514b47;
+}
+
+/* Formación complementaria */
+
+.formacion-complementaria li {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* Jerarquía de títulos */
+
+.sobre-mi h2,
+.formacion h2,
+.competencias h2,
+.formacion-complementaria h2,
+.experiencia h2,
+.idiomas h2,
+.contacto h2 {
+    font-size: 27px;
+}
+
+/* Mejor lectura en pantallas medianas */
+
+@media screen and (max-width: 1100px) {
+    .formacion,
+    .competencias,
+    .formacion-complementaria,
+    .experiencia {
+        grid-column: 1 / -1;
+    }
+}
+
+/* Móvil */
+
+@media screen and (max-width: 700px) {
+    body {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .texto-sobre-mi p {
+        font-size: 15px;
+    }
+
+    .estudio p,
+    .estudio li,
+    .competencia li,
+    .puesto p,
+    .puesto li,
+    .formacion-complementaria li {
+        font-size: 15px;
+    }
+}
+
+
