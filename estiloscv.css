@@ -188,26 +188,31 @@ a:focus-visible {
     position: relative;
     z-index: 1;
 
-    min-width: 0;
+    width: fit-content;
+    justify-self: center;
+
+    padding: 10px 14px;
+
+    background: #e8e2dc;
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 4px;
 
 }
-
 
 .marca img {
 
     display: block;
 
     width: 100%;
-    max-width: 145px;
-
-    max-height: 100px;
+    max-width: 165px;
+    max-height: 110px;
 
     height: auto;
 
     object-fit: contain;
 
 }
-
 
 /* Nombre */
 
