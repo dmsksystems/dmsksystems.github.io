@@ -427,6 +427,8 @@ a:focus-visible {
 
     max-width: 1050px;
 
+    margin-inline: auto;
+
     padding-left: 35px;
 
     border-left: 4px solid var(--burgundy);
